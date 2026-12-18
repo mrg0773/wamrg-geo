@@ -1,0 +1,54 @@
+[
+  {
+    "file": "pages.json",
+    "sources": [
+      "https://wamrg.ru/",
+      "https://wamrg.ru/agency/",
+      "https://wamrg.ru/analitika-stenda/",
+      "https://wamrg.ru/blog/",
+      "https://wamrg.ru/cases/",
+      "https://wamrg.ru/catalog/",
+      "https://wamrg.ru/contacts/",
+      "https://wamrg.ru/corp/",
+      "https://wamrg.ru/devrel/",
+      "https://wamrg.ru/faq/",
+      "https://wamrg.ru/games/",
+      "https://wamrg.ru/max/",
+      "https://wamrg.ru/novogodniy-korporativ/",
+      "https://wamrg.ru/portfolio/",
+      "https://wamrg.ru/roblox-minecraft/"
+    ]
+  },
+  {
+    "file": "catalog.json",
+    "sources": [
+      "https://wamrg.ru/catalog/"
+    ]
+  },
+  {
+    "file": "articles.json",
+    "sources": [
+      "https://wamrg.ru/blog/ai-video-na-stende/",
+      "https://wamrg.ru/blog/aktivnosti-na-stende/",
+      "https://wamrg.ru/blog/",
+      "https://wamrg.ru/blog/hr-sbor-cherez-bota/",
+      "https://wamrg.ru/blog/kvest-dlya-sotrudnikov/",
+      "https://wamrg.ru/blog/kvest-na-vystavke/",
+      "https://wamrg.ru/blog/smeta-korporativa/",
+      "https://wamrg.ru/blog/stoimost-interaktiva/",
+      "https://wamrg.ru/blog/vydacha-prizov/"
+    ]
+  },
+  {
+    "file": "budget.md",
+    "sources": [
+      "https://wamrg.ru/blog/stoimost-interaktiva/"
+    ]
+  },
+  {
+    "file": "prizes.md",
+    "sources": [
+      "https://wamrg.ru/blog/vydacha-prizov/"
+    ]
+  }
+]
